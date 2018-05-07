@@ -1,6 +1,6 @@
 ##  Grocery App (Android Speech to Text Api with Google Firebase backend)
 
-# Written by James Rinella and Brandon Andrews
+###  Written by James Rinella and Brandon Andrews
 
 This android app provides a convenient way to manage a grocery list utilizing text-to-speech and speech-to-text.  Your items will display in a list form and each item will have ability to edit its quantity as well as item deletion.  Upon using this functionality, you will be verbally told that the operation was successful on your item.  There is also the ability to add items to your list using the built in android microphone.  The Speech to text Api normally does an impressive job of picking up exactly what you say but make sure background noise is minimal when trying to add an item to your grocery list.  The item should now appear at the bottom of the list (you may have to swipe up on the list to see it). Lastly, the app is able to read your entire list out loud.
 
